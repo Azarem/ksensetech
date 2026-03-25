@@ -1,0 +1,40 @@
+{
+  "name": "ksensetech",
+  "version": "1.0.0",
+  "description": "DemoMed healthcare API assessment sample using Next.js and TypeScript",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "analyze": "tsx scripts/run-assessment.ts",
+    "analyze:submit": "tsx scripts/run-assessment.ts --submit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Azarem/ksensetech.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Azarem/ksensetech/issues"
+  },
+  "homepage": "https://github.com/Azarem/ksensetech#readme",
+  "dependencies": {
+    "next": "^16.2.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^9.39.4",
+    "eslint-config-next": "^16.2.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
